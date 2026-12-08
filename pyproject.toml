@@ -1,7 +1,8 @@
 [project]
 name = "spotify-hit-analysis"
 version = "0.1.0"
-description = ""
+description = "Prédiction si un morceau peu devenir un 'hit' ou non 
+à partir de ses caractéristiquess audio extraites de Spotify"
 
 readme = "README.md"
 requires-python = ">=3.12"
